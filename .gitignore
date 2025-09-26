@@ -1,0 +1,25 @@
+# Compiled output & temporary files
+/bin/
+/obj/
+
+# Projektmetadaten, Cache und Logs
+.project.json
+*.log
+*.cache
+
+# Lokale Entwicklungs- und Editor-Einstellungen
+.vs/
+*.user
+*.suo
+
+# Automatisch generierte NuGet-Pakete / Package-Verzeichnisse
+/packages/
+/*.nupkg
+
+# Backup- und temporäre Dateien
+*.bak
+*.tmp
+
+# Sonstige temporäre Dateien bei Studio oder Windows
+Thumbs.db
+desktop.ini
